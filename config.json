@@ -1,0 +1,11 @@
+{
+  "slide_delay": 10,
+  "show_info": true,
+  "auto_update": false,
+  "remote_source": "",
+  "download_folder": "./photos",
+  "shuffle": false,
+  "loop": true,
+  "pause_on_start": false,
+  "display_mode": 0
+}
